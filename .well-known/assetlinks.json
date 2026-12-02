@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.bebsapps.pricetag",
+        "sha256_cert_fingerprints": ["D1:C9:A5:17:95:87:5B:3D:1A:9F:E6:C5:2E:17:83:B7:1C:29:FC:51:41:1D:96:03:2A:DC:AF:EC:83:3D:14:68"]
+      }
+    }]
